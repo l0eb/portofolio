@@ -42,7 +42,7 @@
     "globals": "^17.15.0",
     "postcss": "^8.4.25",
     "tailwindcss": "^4.3.3",
-    "vite": "^8.4.1"
+    "vite": "^8.4.5"
   },
   "engines": {
     "node": "22.x"
